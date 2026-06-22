@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  offer-tracker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: local_marketplace_tracker
+    restart: unless-stopped
+    volumes:
+      - ./logs:/app/logs
+      - ./data:/app/data
+    env_file:
+      - .env
+    environment:
+      - DATABASE_PATH=/app/data/tracker.db

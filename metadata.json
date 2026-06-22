@@ -1,0 +1,6 @@
+{
+  "name": "Marketplace Offers & WhatsApp Tracker",
+  "description": "Automated personal marketplace offer monitor and price history tracker with AI generation and WhatsApp Group notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
